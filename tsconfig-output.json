@@ -1,0 +1,82 @@
+{
+    "compilerOptions": {
+        "target": "esnext",
+        "lib": [
+            "dom",
+            "dom.iterable",
+            "esnext"
+        ],
+        "allowJs": true,
+        "skipLibCheck": true,
+        "strict": true,
+        "noEmit": true,
+        "esModuleInterop": true,
+        "module": "esnext",
+        "moduleResolution": "bundler",
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        "jsx": "preserve",
+        "incremental": true,
+        "plugins": [
+            {
+                "name": "next"
+            }
+        ],
+        "baseUrl": "./",
+        "paths": {
+            "@/*": [
+                "./*"
+            ],
+            "@lib/*": [
+                "lib/*"
+            ]
+        },
+        "allowSyntheticDefaultImports": true,
+        "resolvePackageJsonExports": true,
+        "resolvePackageJsonImports": true,
+        "preserveConstEnums": true,
+        "useDefineForClassFields": true,
+        "noImplicitAny": true,
+        "noImplicitThis": true,
+        "strictNullChecks": true,
+        "strictFunctionTypes": true,
+        "strictBindCallApply": true,
+        "strictPropertyInitialization": true,
+        "strictBuiltinIteratorReturn": true,
+        "alwaysStrict": true,
+        "useUnknownInCatchVariables": true
+    },
+    "files": [
+        "./next-env.d.ts",
+        "./global.d.ts",
+        "./next.config.ts",
+        "./lib/utils.ts",
+        "./app/layout.tsx",
+        "./app/page.tsx",
+        "./app/components/About.tsx",
+        "./app/components/Contact.tsx",
+        "./app/components/Footer.tsx",
+        "./app/components/Hero.tsx",
+        "./app/components/Navbar.tsx",
+        "./app/components/Projects.tsx",
+        "./app/components/Skills.tsx",
+        "./app/components/ui/button.tsx",
+        "./.next/types/cache-life.d.ts",
+        "./.next/types/routes.d.ts",
+        "./.next/types/validator.ts",
+        "./.next/types/app/layout.ts",
+        "./.next/types/app/page.ts"
+    ],
+    "include": [
+        "next-env.d.ts",
+        "**/*.ts",
+        "**/*.tsx",
+        ".next/types/**/*.ts",
+        ".next/dev/types/**/*.ts",
+        "**/*.mts",
+        "global.d.ts"
+    ],
+    "exclude": [
+        "node_modules"
+    ]
+}
